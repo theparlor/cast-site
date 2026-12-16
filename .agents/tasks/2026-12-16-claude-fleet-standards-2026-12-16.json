@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../cast-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "941b5c0",
+  "objective": "Add the root CONTEXT.md index with the product class declaration (CTX-1, STD-1) and remove the em dash from README (STD-2)",
+  "owned_paths": [
+    "CONTEXT.md",
+    "README.md"
+  ],
+  "started": "2026-12-16T12:25:59-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T12:27:41-05:00"
+}
